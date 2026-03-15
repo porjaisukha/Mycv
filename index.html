@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Porjai Sukha | Portfolio</title>
+    <!-- SEO Best Practices -->
+    <meta name="description" content="Portfolio of Porjai Sukha (พอใจ สุขหา), a creative professional focusing on modern web design, problem-solving, and continuous learning.">
+    <meta name="keywords" content="Porjai Sukha, พอใจ สุขหา, Portfolio, Resume, CV">
+    
+    <link rel="stylesheet" href="style.css">
+    <!-- Modern Typography: Inter for English, Noto Sans Thai for Thai -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Noto+Sans+Thai:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="hero" id="home">
+        <div class="glass-container">
+            <div class="profile-img-container">
+                <div class="profile-placeholder">PS</div>
+            </div>
+            <h1 class="name-th">พอใจ สุขหา</h1>
+            <h2 class="name-en">Porjai Sukha</h2>
+            <p class="tagline">Creative Professional</p>
+            <div class="social-links">
+                <a href="#about" class="btn btn-primary" id="btn-about">เกี่ยวกับฉัน</a>
+                <a href="#contact" class="btn btn-secondary" id="btn-contact">ช่องทางการติดต่อ</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="section">
+            <h2 class="section-title">เกี่ยวกับฉัน (About Me)</h2>
+            <div class="content">
+                <p>สวัสดีค่ะ ฉันชื่อ <strong>พอใจ สุขหา</strong> ฉันมีความมุ่งมั่นและตั้งใจในการทำงาน พร้อมเรียนรู้สิ่งใหม่ ๆ ตลอดเวลา เพื่อนำมาพัฒนาตนเองและช่วยให้องค์กรเติบโตอย่างยั่งยืน ฉันชื่นชอบการแก้ปัญหาและมีความคิดสร้างสรรค์ในการสร้างผลงานที่มีคุณภาพ</p>
+            </div>
+        </section>
+
+        <section id="skills" class="section bg-light">
+            <h2 class="section-title">ทักษะความสามารถ (Skills)</h2>
+            <div class="skills-grid">
+                <div class="skill-card" id="skill-communication">
+                    <h3>การสื่อสาร (Communication)</h3>
+                    <div class="progress-bar"><div class="progress" style="width: 90%;"></div></div>
+                </div>
+                <div class="skill-card" id="skill-teamwork">
+                    <h3>การทำงานเป็นทีม (Teamwork)</h3>
+                    <div class="progress-bar"><div class="progress" style="width: 95%;"></div></div>
+                </div>
+                <div class="skill-card" id="skill-problem-solving">
+                    <h3>การแก้ปัญหา (Problem Solving)</h3>
+                    <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+                </div>
+                <div class="skill-card" id="skill-creativity">
+                    <h3>ความคิดสร้างสรรค์ (Creativity)</h3>
+                    <div class="progress-bar"><div class="progress" style="width: 88%;"></div></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <h2 class="section-title">ช่องทางการติดต่อ (Contact)</h2>
+            <div class="contact-info">
+                <div class="contact-card" id="contact-email">
+                    <span class="icon">📧</span>
+                    <h3>Email</h3>
+                    <p>porjai.sukha@example.com</p>
+                </div>
+                <div class="contact-card" id="contact-phone">
+                    <span class="icon">📱</span>
+                    <h3>Phone</h3>
+                    <p>+66 89 123 4567</p>
+                </div>
+                <div class="contact-card" id="contact-location">
+                    <span class="icon">📍</span>
+                    <h3>Location</h3>
+                    <p>Bangkok, Thailand</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Porjai Sukha. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Simple script for smooth scroll behavior fallback and interactions -->
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
